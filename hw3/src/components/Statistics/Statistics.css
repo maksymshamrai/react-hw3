@@ -1,0 +1,44 @@
+.statistics {
+  width: 300px;
+  margin: 40px auto;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  padding: 20px 0;
+  margin: 0;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 16px;
+  color: #4a4a4a;
+}
+
+.stat-list {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.item {
+  flex: 1;
+  padding: 15px 0;
+  text-align: center;
+  background-color: #4fc3f7;
+  color: #ffffff;
+}
+
+.label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.percentage {
+  font-size: 18px;
+  font-weight: 700;
+}

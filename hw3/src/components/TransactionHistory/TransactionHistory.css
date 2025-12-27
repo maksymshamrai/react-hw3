@@ -1,0 +1,27 @@
+.transaction-history {
+  width: 600px;
+  margin: 40px auto;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.transaction-history thead {
+  background-color: #00bcd4;
+  color: #ffffff;
+}
+
+.transaction-history th,
+.transaction-history td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+
+.transaction-history tbody tr:nth-child(even) {
+  background-color: #f5f5f5;
+}
+
+.transaction-history tbody tr:hover {
+  background-color: #e0f7fa;
+}
